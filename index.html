@@ -1,0 +1,513 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>TaskBuddy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="phone">
+
+        <!-- WELCOME -->
+
+        <div class="screen active" id="welcomeScreen">
+
+            <div class="gradientScreen">
+
+                <div class="logo">
+
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <h1>TaskBuddy</h1>
+
+                <p>Din platform til fleksible jobs og små opgaver</p>
+
+
+                <div class="infoBox">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <div>
+
+                        <h4>Fleksibel arbejdstid</h4>
+
+                        <p>Vælg selv hvornår du vil arbejde</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="infoBox">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+
+                        <h4>Lokale opgaver</h4>
+
+                        <p>Find jobs tæt på dig</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="infoBox">
+
+                    <i class="fa-solid fa-dollar-sign"></i>
+
+                    <div>
+
+                        <h4>Fair betaling</h4>
+
+                        <p>Du bestemmer din pris</p>
+
+                    </div>
+
+                </div>
+
+
+                <button onclick="showScreen('loginScreen')">
+
+                    Kom i gang
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- LOGIN -->
+
+        <div class="screen" id="loginScreen">
+
+            <div class="gradientScreen">
+
+                <h2>Velkommen tilbage</h2>
+
+                <p>Log ind for at fortsætte</p>
+
+                <div class="switchLogin">
+
+                    <button>Log ind</button>
+
+                    <button>Opret bruger</button>
+
+                </div>
+
+                <input type="text"
+                placeholder="Email">
+
+                <input type="password"
+                placeholder="Adgangskode">
+
+                <button onclick="openApp()">
+
+                    Log ind
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- APP -->
+
+        <div class="screen appScreen" id="appScreen">
+
+
+            <!-- TOPBAR -->
+
+            <div class="topbar">
+
+                <h3>TaskBuddy</h3>
+
+                <button class="roleBtn"
+                onclick="switchRole()">
+
+                    Kunde
+
+                </button>
+
+            </div>
+
+
+
+            <!-- JOBS -->
+
+            <div class="page activePage"
+            id="jobsPage">
+
+                <div class="searchBar">
+
+                    <input type="text"
+                    placeholder="Søg efter jobs...">
+
+                </div>
+
+                <div class="filterRow">
+
+                    <button>Alle</button>
+
+                    <button>Flyttehjælp</button>
+
+                    <button>Havearbejde</button>
+
+                </div>
+
+                <div id="jobList"></div>
+
+            </div>
+
+
+
+            <!-- BESKEDER -->
+
+            <div class="page"
+            id="messagePage">
+
+                <h2>Beskeder</h2>
+
+                <div class="messageCard">
+
+                    <div class="circle"></div>
+
+                    <div>
+
+                        <h4>Anders Nielsen</h4>
+
+                        <p>Jeg kan godt starte kl 14</p>
+
+                    </div>
+
+                </div>
+
+                <div class="messageCard">
+
+                    <div class="circle"></div>
+
+                    <div>
+
+                        <h4>Emma Larsen</h4>
+
+                        <p>Perfekt! Ses i morgen</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OPRET JOB -->
+
+            <div class="page"
+            id="createPage">
+
+                <h2>Opret opgave</h2>
+
+                <input type="text"
+                id="jobTitle"
+                placeholder="Opgavetitel">
+
+                <select id="category">
+
+                    <option>Vælg kategori</option>
+
+                    <option>Flyttehjælp</option>
+
+                    <option>Havearbejde</option>
+
+                    <option>Malerarbejde</option>
+
+                </select>
+
+                <div class="doubleInput">
+
+                    <input type="number"
+                    id="jobPrice"
+                    placeholder="Pris">
+
+                    <input type="text"
+                    id="jobLocation"
+                    placeholder="Lokation">
+
+                </div>
+
+                <textarea
+                placeholder="Beskrivelse"></textarea>
+
+                <button onclick="createJob()">
+
+                    Opret opgave
+
+                </button>
+
+                <p id="message"></p>
+
+            </div>
+
+
+
+            <!-- PROFIL -->
+
+            <div class="page"
+            id="profilePage">
+
+                <div class="profileCard">
+
+                    <div class="profileTop">
+
+                        <div class="profileImage"></div>
+
+                        <div>
+
+                            <h3>Maria Jensen</h3>
+
+                            <p>Aarhus, Danmark</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="stats">
+                        <div>
+                            <h4>12</h4>
+
+                            <p>Jobs</p>
+                        </div>
+                        <div>
+                            <h4>4.8</h4>
+                            <p>Rating</p>
+                        </div>
+                        <div>
+                            <h4>5</h4>
+                            <p>Badges</p>
+                        </div>
+                    </div>
+                </div>
+     <!-- Jobs overview  -->
+
+<br>
+<h4> Anmeldelse </h4>
+<div class="reviewCard">
+
+    <div class="reviewTop">
+        <div class="reviewName">Peter Hansen</div>
+
+        <div class="reviewStars">
+            ★★★★★
+        </div>
+    </div>
+
+    <div class="reviewText">
+        Super app til flytninger. Alt kom til tiden og medarbejderne var professionelle.
+    </div>
+
+    <div class="reviewTime">
+        for 2 dage siden
+    </div>
+
+</div>
+
+<div class="reviewCard">
+
+    <div class="reviewTop">
+        <div class="reviewName">Not Peter Hansen</div>
+
+        <div class="reviewStars">
+            ★★★★☆
+        </div>
+    </div>
+
+    <div class="reviewText">
+       Very professional. Provided moving and a back massage!
+    </div>
+
+    <div class="reviewTime">
+        for 5 dage siden
+    </div>
+
+</div>
+
+<div class="activeJobsCard">
+
+    <div class="activeJobsHeader">
+        <h3>Mine aktive jobs</h3>
+        <div class="activeCount">2 aktive</div>
+    </div>
+
+    <!-- JOB 1 -->
+    <div class="activeJob">
+
+        <div class="activeJobTop">
+            <div class="activeJobTitle">
+                Have hjælp - græsslåning
+            </div>
+
+            <div class="jobStatus completed">
+                Gennemført
+            </div>
+        </div>
+
+        <div class="activeJobDetails">
+            <span>📍 Randers</span>
+            <span>•</span>
+            <span>1 dag tilbage</span>
+            <span>•</span>
+            <span>1.500 kr</span>
+        </div>
+
+        <div class="activeJobPrice">
+            350 kr
+        </div>
+
+    </div>
+
+    <!-- JOB 2 -->
+    <div class="activeJob">
+
+        <div class="activeJobTop">
+            <div class="activeJobTitle">
+                Rengøring af lejlighed
+            </div>
+
+            <div class="jobStatus pending">
+                Afventer
+            </div>
+        </div>
+
+        <div class="activeJobDetails">
+            <span>📍 Viby J</span>
+            <span>•</span>
+            <span>Færdig i 3 dage</span>
+            <span>•</span>
+            <span>1.000 kr</span>
+        </div>
+
+        <div class="activeJobPrice">
+            150 kr
+        </div>
+
+    </div>
+
+</div>
+            </div>
+
+
+
+            <!-- DASHBOARD -->
+
+            <div class="page"
+            id="dashboardPage">
+
+                <h2>Udbyder Dashboard</h2>
+
+                <div class="dashboardGrid">
+
+                    <div class="dashboardCard">
+
+                        <h4>I dag</h4>
+
+                        <p>450 kr</p>
+
+                    </div>
+
+                    <div class="dashboardCard">
+
+                        <h4>Denne uge</h4>
+
+                        <p>2.340 kr</p>
+
+                    </div>
+
+                    <div class="dashboardCard">
+
+                        <h4>Måned</h4>
+
+                        <p>9.870 kr</p>
+
+                    </div>
+
+                    <div class="dashboardCard">
+
+                        <h4>Total</h4>
+
+                        <p>74.500 kr</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- BUNDMENU -->
+
+            <div class="bottomMenu">
+
+                <button onclick="showPage('jobsPage')">
+
+                    <i class="fa-solid fa-house"></i>
+
+                </button>
+
+                <button onclick="showPage('messagePage')">
+
+                    <i class="fa-solid fa-message"></i>
+
+                </button>
+
+                <button onclick="showPage('createPage')">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+                <button onclick="showPage('profilePage')">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+                <button onclick="showPage('dashboardPage')">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

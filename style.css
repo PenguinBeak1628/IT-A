@@ -1,0 +1,583 @@
+/* style.css */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:Arial;
+}
+
+body{
+
+    background:#222;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+}
+
+.phone{
+
+    width:390px;
+
+    height:844px;
+
+    background:white;
+
+    border-radius:40px;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+
+/* SCREENS */
+
+.screen{
+
+    display:none;
+
+    height:100%;
+}
+
+.active{
+
+    display:block;
+}
+
+
+/* GRADIENT */
+
+.gradientScreen{
+
+    height:100%;
+
+    background: linear-gradient(180deg,#1f6bff,#14d89a);
+
+    padding:30px;
+
+    color:white;
+}
+
+.logo{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,0.2);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+    margin:auto;
+
+    margin-top:80px;
+}
+
+.gradientScreen h1,
+.gradientScreen h2{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+.gradientScreen p{
+
+    text-align:center;
+
+    margin-top:10px;
+}
+
+
+/* INFO */
+
+.infoBox{
+
+    display:flex;
+
+    gap:15px;
+
+    background:rgba(255,255,255,0.1);
+
+    padding:15px;
+
+    border-radius:20px;
+
+    margin-top:20px;
+}
+
+
+/* INPUTS */
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:15px;
+
+    margin-top:15px;
+
+    background:#f2f2f2;
+}
+
+
+/* BUTTON */
+
+button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:15px;
+
+    margin-top:15px;
+
+    background:#1f6bff;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+
+/* LOGIN */
+
+.switchLogin{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:20px;
+}
+
+
+/* APP */
+
+.appScreen{
+
+    background:#f8f8f8;
+}
+
+
+/* TOPBAR */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    background:white;
+}
+
+.roleBtn{
+
+    width:auto;
+
+    margin:0;
+
+    padding:10px 15px;
+}
+
+
+/* PAGE */
+
+.page{
+
+    display:none;
+
+    padding:20px;
+
+    height:700px;
+
+    overflow-y:auto;
+}
+
+.activePage{
+
+    display:block;
+}
+
+
+/* SEARCH */
+
+.searchBar input{
+
+    background:white;
+}
+
+
+/* FILTER */
+
+.filterRow{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:15px;
+}
+
+.filterRow button{
+
+    width:auto;
+
+    padding:10px 15px;
+
+    margin:0;
+}
+
+
+/* JOB CARD */
+
+.jobCard{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    margin-top:15px;
+}
+
+
+/* MESSAGE */
+
+.messageCard{
+
+    display:flex;
+
+    gap:15px;
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    margin-top:15px;
+}
+
+.circle{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background:#14d89a;
+}
+
+
+/* CREATE */
+
+.doubleInput{
+
+    display:flex;
+
+    gap:10px;
+}
+
+
+/* PROFILE */
+
+.profileCard{
+
+    background: linear-gradient(135deg,#1f6bff,#14d89a);
+
+    color:white;
+
+    padding:20px;
+
+    border-radius:25px;
+}
+
+.profileTop{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+}
+
+.profileImage{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:white;
+}
+
+.stats{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:20px;
+}
+
+
+/* DASHBOARD */
+
+.dashboardGrid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.dashboardCard{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+}
+
+
+/* MENU */
+
+.bottomMenu{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    background:white;
+
+    padding:10px;
+
+    border-top:1px solid #ddd;
+}
+
+.bottomMenu button{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    margin:0;
+
+    font-size:18px;
+}
+
+
+
+/* =========================
+   REVIEW / RATING CARD
+========================= */
+
+.reviewCard{
+    background:white;
+    padding:18px;
+    border-radius:20px;
+    margin-top:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.06);
+}
+
+.reviewTop{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.reviewName{
+    font-size:15px;
+    font-weight:700;
+    color:#222;
+}
+
+.reviewStars{
+    color:#ffbf00;
+    font-size:14px;
+    letter-spacing:2px;
+}
+
+.reviewText{
+    color:#666;
+    font-size:14px;
+    line-height:1.5;
+    margin-top:5px;
+}
+
+.reviewTime{
+    margin-top:10px;
+    font-size:12px;
+    color:#999;
+}
+
+/* OPTIONAL SMALLER VERSION */
+
+.reviewCard.small{
+    padding:14px;
+    border-radius:16px;
+}
+
+.reviewCard.small .reviewText{
+    font-size:13px;
+}
+
+/* STAR HOVER EFFECT (if clickable later) */
+
+.reviewStars span{
+    transition:0.2s;
+    cursor:pointer;
+}
+
+.reviewStars span:hover{
+    transform:scale(1.15);
+    color:#ffaa00;
+}
+
+
+/* =========================
+   ACTIVE JOBS CARD
+========================= */
+
+.activeJobsCard{
+    background:white;
+    padding:20px;
+    border-radius:24px;
+    margin-top:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.06);
+}
+
+.activeJobsHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.activeJobsHeader h3{
+    font-size:18px;
+    color:#222;
+}
+
+.activeCount{
+    font-size:14px;
+    color:#4c7dff;
+    font-weight:600;
+}
+
+
+/* SINGLE JOB */
+
+.activeJob{
+    padding:14px 0;
+    border-bottom:1px solid #f1f1f1;
+}
+
+.activeJob:last-child{
+    border-bottom:none;
+    padding-bottom:0;
+}
+
+
+/* TOP ROW */
+
+.activeJobTop{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.activeJobTitle{
+    font-size:15px;
+    font-weight:700;
+    color:#222;
+}
+
+
+/* STATUS BADGES */
+
+.jobStatus{
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.jobStatus.completed{
+    background:#dff8ea;
+    color:#16a34a;
+}
+
+.jobStatus.pending{
+    background:#fff3d6;
+    color:#d48a00;
+}
+
+
+/* DETAILS */
+
+.activeJobDetails{
+    display:flex;
+    gap:10px;
+    margin-top:8px;
+    color:#888;
+    font-size:13px;
+}
+
+
+/* PRICE */
+
+.activeJobPrice{
+    margin-top:10px;
+    font-size:16px;
+    font-weight:700;
+    color:#16a34a;
+}
